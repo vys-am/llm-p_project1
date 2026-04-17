@@ -63,32 +63,23 @@ INFO:     127.0.0.1:59836 - "GET /favicon.ico HTTP/1.1" 404 Not Found
 ## Результат запуска программы 
 ![uv run](images_to_readme/2.uv_application_start.png)
 ## Внешний вид Swagger
-![swagger](images_to_readme/3.Внешний_вид_swagger.png)
-
+![swagger](images_to_readme/3.Внешний_вид_swagger.png)
 ## POST /auth/register - регистрация пользователя
 ![POST /auth/register](images_to_readme/4.auth_register.png)
-
 ## POST /auth/login - получение JWT токена
 ![POST /auth/login](images_to_readme/5.auth_login.png)
-
 ## Авторизация в сваггере
 ![auth_swagger_1](images_to_readme/6.авторизация1.png)
 ![auth_swagger_2](images_to_readme/7.авторизация2.png)
-
 ## GET /auth/me - профиль пользователя
 ![GET /auth/me](images_to_readme/8.auth_me.png)
-
 ## POST /chat - отправка сообщения LLM
 ![POST /chat](images_to_readme/9.chat_me.png)
-
 ## GET /chat/history - смотрим историю сообщений
 ![GET /chat/history](images_to_readme/10.check_history.png)
-
 ## DELETE /chat/history - удаляем историю сообщений
 ![DELETE /chat/history](images_to_readme/11.del_history1.png)
-
 ## Смотрим на историю ПОСЛЕ удаления истории
 ![GET /chat/history2](images_to_readme/12.del_history2.png)
-
 ## GET /health - проверяем статус
 ![GET /health](images_to_readme/13.check_health.png)
