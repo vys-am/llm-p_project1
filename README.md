@@ -59,7 +59,7 @@ INFO:     127.0.0.1:59836 - "GET /favicon.ico HTTP/1.1" 404 Not Found
 
 # Скриншоты работы программы
 ## ruff check
-![ruff check](images_to_readme/1. ruff check.png)
+![ruff check]("images_to_readme/1. ruff check.png")
 ## Результат запуска программы 
 ![uv run](images_to_readme/2. uv application start.png)
 ## Внешний вид Swagger
