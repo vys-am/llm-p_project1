@@ -59,36 +59,36 @@ INFO:     127.0.0.1:59836 - "GET /favicon.ico HTTP/1.1" 404 Not Found
 
 # Скриншоты работы программы
 ## ruff check
-![ruff check](images/1. ruff check.png)
+![ruff check](images_to_readme/1. ruff check.png)
 ## Результат запуска программы 
-![uv run](images/2. uv application start.png)
+![uv run](images_to_readme/2. uv application start.png)
 ## Внешний вид Swagger
-![swagger](images/3. Внешний вид swagger.png)
+![swagger](images_to_readme/3. Внешний вид swagger.png)
 
 ## POST /auth/register - регистрация пользователя
-![POST /auth/register](images/4. auth register.png)
+![POST /auth/register](images_to_readme/4. auth register.png)
 
 ## POST /auth/login - получение JWT токена
-![POST /auth/login](images/5. auth login.png)
+![POST /auth/login](images_to_readme/5. auth login.png)
 
 ## Авторизация в сваггере
-![auth_swagger_1](images/6. авторизация1.png)
-![auth_swagger_2](images/7. авторизация2.png)
+![auth_swagger_1](images_to_readme/6. авторизация1.png)
+![auth_swagger_2](images_to_readme/7. авторизация2.png)
 
 ## GET /auth/me - профиль пользователя
-![GET /auth/me](images/8. auth me.png)
+![GET /auth/me](images_to_readme/8. auth me.png)
 
 ## POST /chat - отправка сообщения LLM
-![POST /chat](images/9. chat me.png)
+![POST /chat](images_to_readme/9. chat me.png)
 
 ## GET /chat/history - смотрим историю сообщений
-![GET /chat/history](images/10. check history.png)
+![GET /chat/history](images_to_readme/10. check history.png)
 
 ## DELETE /chat/history - удаляем историю сообщений
-![DELETE /chat/history](images/11. del history1.png)
+![DELETE /chat/history](images_to_readme/11. del history1.png)
 
 ## Смотрим на историю ПОСЛЕ удаления истории
-![GET /chat/history2](images/12. del history2.png)
+![GET /chat/history2](images_to_readme/12. del history2.png)
 
 ## GET /health - проверяем статус
-![GET /health](images/13. check health.png)
+![GET /health](images_to_readme/13. check health.png)
