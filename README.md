@@ -4,22 +4,40 @@ Cерверное приложение на FastAPI, предоставляющ�
 
 ## Установка
 
-### 1. Создайте виртуальное окружение:
+### 1. Установите uv и создайте виртуальное окружение:
 ```bash
+pip install uv
+uv init 
 uv venv
-source .venv/bin/activate
+source .venv/bin/activate # MacOS/Linux
+.venv\Scripts\activate.bat # Windows
 ```
 ### 2. Установите зависимости:
-```
+```bash
 uv pip install -r <(uv pip compile pyproject.toml)
 ```
-### 3. В .env и заполните переменные:
-```OPENROUTER_API_KEY = тут введите ваш апи ключ. 
+### 3. Получение API-ключа: 
+Теперь вам необходимо зарегистрироваться на платформе [OpenRouter](https://openrouter.ai/) и получить API-ключ.
+### 4. Установка API-ключа: 
+Сначала переименуйте файл .env.example в .env
+Для этого можете использовать следующую команду:
+```bash
+mv .env.example .env
 ```
-### 4. Запуск
-```uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+Затем измените строку с API
 ```
-## API Endpoints
+OPENROUTER_API_KEY = тут введите ваш апи ключ. 
+```
+### 5. Запуск программы:
+Теперь вы можете запустить программу:
+```bash
+uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+```
+### 6. Интерфейс Swagger:
+После запуска приложения [ссылке](http://localhost:8000/docs) вы должны увидеть интерфейс Swagger.
+В этом интерфейсе доступна документация всех реализованных эндпоинтов и возможность их тестирования.
+
+## API Endpoints:
 ```
 - POST /auth/register - регистрация пользователя
 - POST /auth/login - получение JWT токена
@@ -29,5 +47,13 @@ uv pip install -r <(uv pip compile pyproject.toml)
 - DELETE /chat/history - очистка истории
 - GET /health - проверка статуса
 ```
-## Док
-Документация Swagger UI доступна по адресу /docs
+## Дисклеймер
+После запуска программы в терминале вы можете увидеть ошибки 404: 
+```bash
+INFO:     127.0.0.1:59834 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59835 - "GET /apple-touch-icon.png HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59836 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+```
+Это связано с проблемой отсутствия иконок для браузера (favicon).
+Это НЕ мешает работе программы. 
+
