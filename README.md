@@ -4,18 +4,18 @@ Cерверное приложение на FastAPI, предоставляющ�
 
 ## Установка
 
-1. Создайте виртуальное окружение:
+### 1. Создайте виртуальное окружение:
 ```bash
 uv venv
 source .venv/bin/activate
 
-2. Установите зависимости:
+### 2. Установите зависимости:
 uv pip install -r <(uv pip compile pyproject.toml)
 
-3. В .env и заполните переменные:
+### 3. В .env и заполните переменные:
 OPENROUTER_API_KEY = тут введите ваш апи ключ. 
 
-4. Запуск
+### 4. Запуск
 uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 ## API Endpoints
