@@ -10,7 +10,8 @@ uv venv
 source .venv/bin/activate
 ```
 ### 2. Установите зависимости:
-```uv pip install -r <(uv pip compile pyproject.toml)
+```
+uv pip install -r <(uv pip compile pyproject.toml)
 ```
 ### 3. В .env и заполните переменные:
 ```OPENROUTER_API_KEY = тут введите ваш апи ключ. 
