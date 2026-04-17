@@ -63,3 +63,11 @@ touch app/api/routes_chat.py
 touch README.md .env.example
 
 Теперь заполняем файлы питона. 
+
+
+{
+  "access_token": "
+  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzYyODExMzUsImV4cCI6MTc3NjI4NDczNX0.QbecuAataST8p3WVoIuq4z65h-ZUttLA5Kyh7kBwRVQ",
+  "token_type": "bearer"
+}
+
