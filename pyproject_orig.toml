@@ -1,0 +1,65 @@
+[project]
+name = "llm-p"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+
+
+# my api 
+APP_NAME=llm-p
+ENV=local
+
+JWT_SECRET=change_me_super_secret
+JWT_ALG=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=60
+
+SQLITE_PATH=./app.db
+
+OPENROUTER_API_KEY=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
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+OPENROUTER_MODEL=stepfun/step-3.5-flash:free
+OPENROUTER_SITE_URL=https://example.com
+OPENROUTER_APP_NAME=llm-fastapi-openrouter
+
+
+# Гайд. 
+# Создаем основную структуру
+mkdir -p app/core app/db app/schemas app/repositories app/services app/usecases app/api
+
+# Создаем все __init__.py файлы
+touch app/__init__.py
+touch app/core/__init__.py
+touch app/db/__init__.py
+touch app/schemas/__init__.py
+touch app/repositories/__init__.py
+touch app/services/__init__.py
+touch app/usecases/__init__.py
+touch app/api/__init__.py
+
+# Создаем остальные файлы
+touch app/main.py
+touch app/core/config.py
+touch app/core/security.py
+touch app/core/errors.py
+touch app/db/base.py
+touch app/db/session.py
+touch app/db/models.py
+touch app/schemas/auth.py
+touch app/schemas/user.py
+touch app/schemas/chat.py
+touch app/repositories/users.py
+touch app/repositories/chat_messages.py
+touch app/services/openrouter_client.py
+touch app/usecases/auth.py
+touch app/usecases/chat.py
+touch app/api/deps.py
+touch app/api/routes_auth.py
+touch app/api/routes_chat.py
+
+# Создаем README.md и .env.example
+touch README.md .env.example
+
+Теперь заполняем файлы питона. 
